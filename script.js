@@ -4,7 +4,7 @@ import * as THREE from "three";
 // ⚙️ CONFIGURACIÓN: cambia aquí tus datos
 // =========================================================================
 const CONFIG = {
-  nombre: "Pequeña Agente Chefcita",                 // ej. "Agente Sofía"
+  nombre: "Pequeña Agente Nutria 🦦",                 // ej. "Agente Sofía"
   telefono: "527201876545",               // TU WhatsApp: 52 + tus 10 dígitos, sin espacios
   fecha: "2026-12-25T00:00:00",           // cuando sepas la hora: "2026-12-25T19:30:00"
   horaTexto: "Hora por confirmar",        // ej. "7:30 pm"
