@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📁 Mensaje clasificado</title>
+
+    <!-- Vista previa del link (WhatsApp, Messenger, etc.) -->
+    <meta name="description" content="Tienes una misión. Solo tú puedes aceptarla.">
+    <meta property="og:title" content="📁 Mensaje clasificado">
+    <meta property="og:description" content="Tienes una misión. Solo tú puedes aceptarla.">
+    <meta property="og:type" content="website">
+    <!-- Cambia TU-USUARIO por tu usuario de GitHub cuando la subas -->
+    <meta property="og:image" content="https://jesus-yesbath.github.io/invitacion-doomsday/preview.jpg">
+    <meta name="theme-color" content="#050805">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="escena"></canvas>
+
+    <div class="intro" id="intro">
+        <div class="tarjeta">
+            <p class="subtitulo">MENSAJE CLASIFICADO</p>
+            <h1 class="glitch escribiendo" id="tituloIntro"></h1>
+            <p class="texto aparece-despues" id="textoIntro">Solo tú puedes aceptarla.</p>
+            <button id="btnAceptar" class="aparece-despues">Aceptar misión</button>
+        </div>
+    </div>
+
+    <div class="contenido" id="contenido">
+        <h1 class="titulo">¿Vamos al cine?</h1>
+    </div>
+
+    <audio id="musica" loop preload="auto"></audio>
+    <button id="btnSonido" title="Música">🔊</button>
+
+    <button id="btnDetalles">Ver detalles de la misión</button>
+
+    <div class="final" id="final">
+        <div class="tarjeta tarjeta-final">
+            <button class="cerrar" id="btnCerrar">✕</button>
+            <p class="subtitulo">DETALLES DE LA MISIÓN</p>
+            <h2 class="glitch">¿Vamos al cine?</h2>
+
+            <ul class="datos">
+                <li>🎬 <span>Avengers: Doomsday</span></li>
+                <li>📅 <span>Viernes 25 de diciembre</span></li>
+                <li>📍 <span>Cinépolis Galerías Pachuca</span></li>
+                <li>🕐 <span id="hora">Hora por confirmar</span></li>
+            </ul>
+
+            <p class="faltan">Faltan</p>
+            <div class="cuenta">
+                <div><span id="dias">0</span><small>días</small></div>
+                <div><span id="horas">00</span><small>horas</small></div>
+                <div><span id="minutos">00</span><small>min</small></div>
+                <div><span id="segundos">00</span><small>seg</small></div>
+            </div>
+
+            <div class="respuesta" id="respuesta">
+                <button id="btnSi">Sí 🍿</button>
+                <button id="btnNo">No</button>
+            </div>
+
+            <div class="aceptado" id="aceptado">
+                <h3>¡Misión aceptada! 🎉</h3>
+                <p>Nos vemos el 25. Ya quiero que sea ese día 🍿</p>
+                <a id="btnWhats" class="btn-whats" target="_blank" rel="noopener">Confirmar por WhatsApp 💬</a>
+            </div>
+        </div>
+    </div>
+
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
